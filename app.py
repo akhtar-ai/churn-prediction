@@ -10,9 +10,14 @@ from preprocess import prepare
 
 @st.cache_resource
 def load_files():
-    model = joblib.load(ROOT / "models" / "churn_model.pkl")
-    columns = json.load(open(ROOT / "models" / "columns.json"))
-    config = json.load(open(ROOT / "models" / "config.json"))
+    model = joblib.load(ROOT / "churn_model.pkl")
+
+    with open(ROOT / "columns.json") as f:
+        columns = json.load(f)
+
+    with open(ROOT / "config.json") as f:
+        config = json.load(f)
+
     return model, columns, config
 
 model, columns, config = load_files()
