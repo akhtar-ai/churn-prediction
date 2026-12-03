@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 from preprocess import prepare
 
