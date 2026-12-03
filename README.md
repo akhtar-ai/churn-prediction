@@ -54,3 +54,6 @@ Using **assumed** costs (500 per lost customer, 50 per false alarm), the best th
 ## Limitations
 - Costs are assumptions. The data is a single public dataset.
 - The model uses past patterns and does not prove cause and effect.
+- ## prove
+- <img width="1208" height="393" alt="image" src="https://github.com/user-attachments/assets/5d8680fd-e840-48c4-994e-b6ae2e382a9b" />
+
